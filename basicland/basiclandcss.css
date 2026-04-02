@@ -1,0 +1,106 @@
+li {
+  overflow: hidden;
+  list-style: none;
+  padding: 2px 0;
+}
+
+nav {
+  background-color: #212121;
+  display: flex;
+  flex-direction: column;
+  width: 260px;
+  min-height: 100vh;
+  position: absolute;
+}
+
+body {
+  display: flex;
+}
+
+a {
+  text-decoration: none;
+  color: aliceblue;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 19px;
+  font-weight: 400;
+  display: block;
+  width: 80%;
+  box-sizing: border-box;
+  transition: 0.2s;
+  padding: 10px 0px;
+  margin: 0 auto;
+  justify-content: flex-start;
+  align-items: center;
+  display: flex;
+  gap: 8px;
+  margin-left: 10px;
+  padding-left: 20px;
+}
+
+body {
+  padding: 0px;
+  margin: 0px;
+}
+
+img {
+  width: 185px;
+}
+
+div,
+img {
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+  margin-bottom: 8px;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background-color: gray;
+  width: 100%;
+  margin: 8px 0;
+}
+
+li a:hover {
+  color: #ffbc0d;
+  border: #38311f;
+  background: #38311f;
+  border-radius: 10px;
+  margin-left: 30px;
+}
+
+ul {
+  margin-right: 0px;
+  padding-left: 10px;
+}
+
+p {
+  text-align: center;
+  color: honeydew;
+  margin: 8px 3px 0px;
+  font-size: 18px;
+}
+
+span {
+  color: #ffbc0d;
+}
+span:hover {
+  color: #ffbc0d;
+  text-decoration: underline;
+}
+
+/*chat */
+svg {
+  width: 25px;
+  height: 24px;
+  stroke: currentColor; /* Barvu řešíme přes čáru, ne přes výplň */
+  fill: none; /* Vnitřek ikonky zůstane průhledný */
+  transition: 0.2s;
+  flex-shrink: 0;
+}
+/*chat konec*/
+
+li a:hover svg {
+  stroke: #ffbc0d;
+}
